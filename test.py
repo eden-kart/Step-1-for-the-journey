@@ -17,3 +17,8 @@ while True:
 
     pygame.display.update()
     clock.tick(60)
+
+
+#git add .
+#git commit -m "what you changed"
+#git push
