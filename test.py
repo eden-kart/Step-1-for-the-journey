@@ -15,6 +15,7 @@ while True:
             pygame.quit()
             exit()
 
+    window.fill("pink")
     pygame.display.update()
     clock.tick(60)
 
